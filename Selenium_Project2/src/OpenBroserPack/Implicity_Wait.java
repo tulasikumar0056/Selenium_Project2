@@ -18,7 +18,7 @@ public class Implicity_Wait {
     WebDriver driver=new ChromeDriver();//tata
 	driver.manage().window().maximize();
 	//below one is implicitlywait
-	driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
+	
 	driver.get("http://127.0.0.1/orangehrm-2.5.0.2/login.php");
 	driver.findElement(By.xpath("//input[@ name=\"txtUserName\" ]")).sendKeys("selenium");
 	driver.findElement(By.xpath("//input[@ name=\"txtPassword\" ]")).sendKeys("selenium");
@@ -39,6 +39,7 @@ public class Implicity_Wait {
 	
 	a.moveToElement(w).perform();
 	driver.findElement(By.xpath("//span[ text()='Blog']")).click(); // Open forth window.
+	
 	Set<String> allwindows=driver.getWindowHandles();
 	
 	ArrayList<String> array=new ArrayList<String>(allwindows);
